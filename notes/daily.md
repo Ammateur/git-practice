@@ -11,3 +11,6 @@
 ## Day 3
 - 新增读书清单，开始精读 Pro Git
 - 整理了文档协作规范
+
+## Day 4
+- 起草了项目复盘模板 `docs/project-review.md`
