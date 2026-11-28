@@ -15,3 +15,4 @@
 - 每次修改尽量保持单一主题（Atomic commits）
 - 提交信息简明扼要，推荐 Conventional Commits 风格
 - 合并前优先使用 rebase 保持历史整洁
+- 新的提交
