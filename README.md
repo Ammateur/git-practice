@@ -10,3 +10,9 @@
 - `notes/`：日常记录与想法清单
   - `daily.md`：每日记录
   - `ideas.md`：待办与灵感列表
+
+## 维护者
+
+- Learner
+- Alice
+- Bob
